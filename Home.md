@@ -1,1 +1,6 @@
-Welcome to the slightly_awesome_debugging wiki!
+Chrome OS Hardware Debug & Control Tools
+
+https://sites.google.com/a/chromium.org/dev/chromium-os/developer-information-for-chrome-os-devices
+
+Servo | Yoshi 
+https://github.com/bubbadestroy/slightly_awesome_debugging/wiki/Closed-Case-Debug-Source-Code
